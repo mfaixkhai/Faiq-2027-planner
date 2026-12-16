@@ -7,7 +7,7 @@ Every change to the app is listed here, newest first. Each entry says what chang
 Full-screen app on the phone home screen.
 
 ### Added
-- Web app manifest (`display: standalone`), iPhone tags and a radar icon in 4 sizes.
+- Web app manifest (`display: standalone`), iPhone tags and a red planner-book icon with "2027" in 4 sizes.
 - Header, side padding and toasts keep clear of the notch and home bar.
 - Test `tests/pwa.test.mjs` checks the manifest, icons and phone layout.
 
