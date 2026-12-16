@@ -2,6 +2,15 @@
 
 Every change to the app is listed here, newest first. Each entry says what changed for the user (features, UI) and for the code (functions, data).
 
+## 0.3.0 — 2026-12-16
+
+Full-screen app on the phone home screen.
+
+### Added
+- Web app manifest (`display: standalone`), iPhone tags and a radar icon in 4 sizes.
+- Header, side padding and toasts keep clear of the notch and home bar.
+- Test `tests/pwa.test.mjs` checks the manifest, icons and phone layout.
+
 ## 0.2.0 — 2026-12-16
 
 Change tracking setup.
