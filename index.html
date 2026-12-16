@@ -2,7 +2,15 @@
 <html lang="ms">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#131518">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Faiq 2027">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" type="image/png" href="icons/icon-192.png">
 <title>Faiq 2027 planner</title>
 <meta name="claude:search" content="A personal 2027 life planner built on the Wheel of Life and the 12 Week Year method. It has seven tabs: overview with an editable wheel and top priorities, goals with custom progress widgets, a yearly, monthly and weekly planner, a daily checklist with low-energy alternatives, habit trackers, progress charts with execution scores, and weekly and 12-week reviews. Bold poster type, a dark header with a boxing glove, refinery skyline and sea, and colour-coded life areas in light and dark modes.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -24,7 +32,7 @@ pre,.scroll{overflow-x:auto}
 <body data-tab="overview">
 <style>
 .top{background:var(--band);color:#fff;overflow:hidden}
-.tin{max-width:1240px;margin:0 auto;padding:22px 16px 18px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,440px);gap:16px;align-items:center}
+.tin{max-width:1240px;margin:0 auto;padding:calc(22px + env(safe-area-inset-top)) calc(16px + env(safe-area-inset-right)) 18px calc(16px + env(safe-area-inset-left));display:grid;grid-template-columns:minmax(0,1fr) minmax(0,440px);gap:16px;align-items:center}
 .top h1{font-size:clamp(40px,8vw,64px)}
 .kick{margin:0 0 8px;color:#f6c344;font-weight:600}
 .sub{margin:10px 0 14px;color:#c9ccd1;max-width:40ch}
@@ -258,7 +266,8 @@ textarea{resize:vertical;padding-right:56px}
 #toast[hidden]{display:none}#toast button{min-height:40px;border-radius:12px;border:0;background:var(--sun);color:#16181b;font-weight:700;padding:0 14px}
 #mich{position:fixed;left:16px;right:16px;bottom:90px;z-index:40;text-align:center;font-size:15px;pointer-events:none}
 #mich:not(:empty){background:var(--band);color:#fff;padding:10px;border-radius:14px}
-@media(max-width:700px){#toast{bottom:96px}}
+@media(max-width:700px){#toast{bottom:calc(96px + env(safe-area-inset-bottom))}}
+main{padding-left:calc(16px + env(safe-area-inset-left))!important;padding-right:calc(16px + env(safe-area-inset-right))!important}
 </style>
 <div id="ov" hidden></div>
 <div id="toast" hidden></div>
